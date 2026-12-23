@@ -69,3 +69,5 @@ Testing/
 
 .pio/
 .vscode/
+draft/
+.DS_Store
